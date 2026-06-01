@@ -14,6 +14,7 @@ Analizamos acero, geometría y tradición artesanal — desde los talleres de Sa
 ## Recursos
 
 - **Web:** [hamonoclub.com](https://hamonoclub.com)
+- **Tipos de cuchillos japoneses:** [hamonoclub.com/tipos-de-cuchillos-japoneses-guia-completa/](https://hamonoclub.com/tipos-de-cuchillos-japoneses-guia-completa/)
 - **Guía de aceros japoneses:** [hamonoclub.com/aceros-japoneses-vg10-aus10-sg2-aogami/](https://hamonoclub.com/aceros-japoneses-vg10-aus10-sg2-aogami/)
 - **Mejores cuchillos japoneses:** [hamonoclub.com/mejores-cuchillos-japoneses/](https://hamonoclub.com/mejores-cuchillos-japoneses/)
 - **Guía de marcas:** [hamonoclub.com/marcas-cuchillos-japoneses/](https://hamonoclub.com/marcas-cuchillos-japoneses/)
